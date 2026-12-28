@@ -1,0 +1,17 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Modelos descargables pesados (MediaPipe)
+*.task
+
+# Caché y exportaciones de Godot 4
+.godot/
+export_presets.cfg
+
+# Editores y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
