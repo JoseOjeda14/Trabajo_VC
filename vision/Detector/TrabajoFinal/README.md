@@ -10,7 +10,7 @@ Usa `../P4/yolo11n-pose.pt`. Necesita `ultralytics` y `opencv-python`.
 
 Teclas: **Q/ESC** salir, **R** reiniciar jugadores, **E** espejo.
 
-## Usarlo desde vuestro código
+## Usar desde el código
 
 ```python
 import cv2
@@ -35,5 +35,5 @@ for j in detector.procesar(frame):
 - El jugador 1 es quien empieza a la izquierda de la pantalla. Si alguien
   desaparece más de 1,5 s, su número queda libre.
 
-Ejecutadlo con el Python 3.11 del sistema (`python` en la terminal). En el
+Ejecutar con el Python 3.11 del sistema (`python` en la terminal). En el
 entorno conda `VC_P4` falla al cargar PyTorch (`OMP: Error #15`, está instalado dos veces).
